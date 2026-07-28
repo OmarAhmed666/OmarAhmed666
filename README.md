@@ -58,7 +58,7 @@ Multi-agent architectures built on LangGraph, including a six-agent marketing au
  
 ## Currently
  
-- Leading a 5-person team for the Digitopia competition (project direction under evaluation — leaning agriculture / informal-economy fintech)
+- Competing in Digitopia (AI & Software Solutions track), leading a 5-person team
 - Going deeper into multi-agent system design — architecture patterns, agent coordination, and tool orchestration
 - Staying deliberately in AI/ML — FastAPI is a deployment tool for me, not a pivot to backend
 ## Stack
