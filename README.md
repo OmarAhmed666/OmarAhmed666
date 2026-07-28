@@ -1,6 +1,6 @@
 # Omar Ahmed Fouad
  
-Final-year CS student (El-Shorouk Academy, Class of 2027) focused on applied AI/ML — agentic systems, RAG, and computer vision. Currently in the ITI Level 2 AI track. Oracle Certified Foundations Associate – Agentic AI.
+Final-year CS student (El-Shorouk Academy, Class of 2027) focused on applied AI/ML — agentic systems, RAG,NLP and computer vision. Currently in the ITI Level 2 AI track. Oracle Certified Foundations Associate – Agentic AI.
  
 I build pipelines that ship, not just notebooks. Below are the projects with actual numbers behind them.
  
@@ -27,7 +27,7 @@ Multi-agent architectures built on LangGraph, including a six-agent marketing au
 ## Currently
  
 - Leading a 5-person team for the Digitopia competition (project direction under evaluation — leaning agriculture / informal-economy fintech)
-- Building one deep, portfolio-anchor project for the pre-semester stretch
+- Going deeper into multi-agent system design — architecture patterns, agent coordination, and tool orchestration
 - Staying deliberately in AI/ML — FastAPI is a deployment tool for me, not a pivot to backend
 ## Stack
  
@@ -39,4 +39,4 @@ Multi-agent architectures built on LangGraph, including a six-agent marketing au
 - ALX - Data Analytics
 - DEPI - Machine Learning
 ---
-📫 Reach me on [LinkedIn](#) · Open to AI/ML internship and entry-level roles
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/omar--ahmed-/) · Open to AI/ML internship and entry-level roles
