@@ -2,7 +2,7 @@
 
 I'm a final-year computer science student at El-Shorouk Academy in Egypt. I build RAG systems and AI agents. I'm looking for an AI engineering internship for summer 2027.
 
-[LinkedIn](https://www.linkedin.com/in/omar--ahmed-/) · [Gmail](mailto:omarahmedjk2005@gmail.com)
+[Portfolio](https://omarahmed666.github.io/) · [LinkedIn](https://www.linkedin.com/in/omar--ahmed-/) · [Gmail](mailto:omarahmedjk2005@gmail.com)
 
 ## Projects
 
@@ -28,7 +28,7 @@ Built with Google ADK, Gemini, FastAPI, Pydantic, Ruff, Docker and GitHub Action
 
 [Code](https://github.com/OmarAhmed666/Hypertension_RAG_application)
 
-Zyad and I built it at the AI hackathon in Creativa Hub Benha in August 2026. It answers blood pressure screening questions from the published USPSTF guideline and cites where each answer comes from. Ask about a dose and it refuses. Ask something the guideline doesn't cover and it says the evidence is insufficient.
+I joined an AI hackathon at Creativa Hub Benha in August 2026 with two friends. We worked on an assistant that answers blood pressure screening questions from the published USPSTF guideline and cites where each answer comes from. Ask about a dose and it refuses. Ask something the guideline doesn't cover and it says the evidence is insufficient.
 
 Built with FastAPI, LangChain, ChromaDB, BM25, a cross-encoder and Docker.
 
